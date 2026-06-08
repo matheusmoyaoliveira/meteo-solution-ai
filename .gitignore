@@ -2,4 +2,4 @@ data/dataset-flood/
 data/dataset-drought-nasa/
 data/dataset_combinado.csv
 __pycache__/
-*.pkl
+
